@@ -3,38 +3,250 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CiteFlow — Academic Citations for Word on macOS</title>
+  <title>CiteFlow — Academic Citations &amp; Bibliography Manager for Word on macOS</title>
+  <meta name="description" content="CiteFlow is a fast, native macOS citation and bibliography manager for Microsoft Word. Format APA 7, IEEE, Chicago, MLA 9, Harvard, and Vancouver citations directly in .docx with zero clunky plugins." />
+  <meta name="keywords" content="CiteFlow, macOS citation manager, Microsoft Word bibliography, APA 7 Word Mac, IEEE citation generator, Zotero alternative Mac, reversible docx citations, DergiPark, arXiv, PubMed, Crossref, OpenAlex" />
+  <meta name="author" content="Murat Onur Kaderoğlu" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://murat-onur-kaderoglu.github.io/citeflow-support/" />
+  <link rel="icon" type="image/png" href="icon.png" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CiteFlow" />
+  <meta property="og:title" content="CiteFlow — Academic Citations for Word on macOS (Zero Plugins)" />
+  <meta property="og:description" content="Pick your style, paste academic links or drop PDFs, and export clean, reversible APA 7, IEEE, Chicago, MLA 9, Harvard, and Vancouver bibliographies straight to Word (.docx)." />
+  <meta property="og:url" content="https://murat-onur-kaderoglu.github.io/citeflow-support/" />
+  <meta property="og:image" content="https://murat-onur-kaderoglu.github.io/citeflow-support/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CiteFlow — Academic Citations for Word on macOS" />
+  <meta name="twitter:description" content="Fast, native macOS citation &amp; bibliography manager for Word. APA 7, IEEE, Chicago, MLA 9, Harvard, Vancouver in 5 languages — local-first, no plugins." />
+  <meta name="twitter:image" content="https://murat-onur-kaderoglu.github.io/citeflow-support/og-image.png" />
+
+  <!-- Structured Data: SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "CiteFlow",
+    "alternateName": "CiteFlow — Academic Citations for Word",
+    "applicationCategory": "EducationalApplication",
+    "applicationSubCategory": "Reference & Bibliography Manager",
+    "operatingSystem": "macOS 14.0+",
+    "softwareVersion": "1.0",
+    "inLanguage": ["en", "tr", "de", "fr", "es"],
+    "url": "https://murat-onur-kaderoglu.github.io/citeflow-support/",
+    "image": "https://murat-onur-kaderoglu.github.io/citeflow-support/og-image.png",
+    "screenshot": "https://murat-onur-kaderoglu.github.io/citeflow-support/og-image.png",
+    "description": "CiteFlow is a lightweight, native macOS SwiftUI citation and bibliography manager for Microsoft Word. It supports APA 7, IEEE, Chicago, MLA 9, Harvard, and Vancouver across English, Turkish, German, French, and Spanish, with direct .docx sync, reversible OOXML in-text citations, PDF drag-and-drop, and local-first privacy.",
+    "author": {
+      "@type": "Person",
+      "name": "Murat Onur Kaderoğlu"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Murat Onur Kaderoğlu"
+    },
+    "featureList": [
+      "APA 7, IEEE, Chicago (Author-Date), MLA 9, Harvard, and Vancouver citation styles",
+      "Full UI and bibliography support in English, Turkish, German, French, and Spanish",
+      "23+ optimized academic sources including DOI, Crossref, OpenAlex, DataCite, arXiv, PubMed, PMC, Semantic Scholar, IEEE Xplore, SpringerLink, ScienceDirect, Nature, Wiley, Taylor & Francis, ACM DL, SAGE, Oxford Academic, Cambridge Core, MDPI, Frontiers, PLOS, Google Books, Open Library, DergiPark, and YÖK Thesis Center",
+      "Title search across Crossref and OpenAlex plus PDF drag-and-drop metadata extraction",
+      "Direct Microsoft Word (.docx) bibliography sync with save-proof OOXML bookmarks",
+      "Reversible in-text citations using native OOXML content controls ([@key] to APA 7 / IEEE / Chicago / MLA 9 / Harvard / Vancouver and back)",
+      "Rich RTF & HTML clipboard copy-paste preserving italics and hanging indents",
+      "Export to Word Sources.xml, BibTeX (.bib), and RIS (.ris)",
+      "University thesis format customization without editing CSL XML",
+      "Automatic 2024a / 2024b disambiguation and locale-aware ALL-CAPS title fixing",
+      "Word (.docx) citation auditor for missing and unused references",
+      "Floating Quick Cite window (Cmd+Shift+K) above Microsoft Word",
+      "Multi-select delete, clear all, Undo (Cmd+Opt+Z), project duplication, and portable JSON backups",
+      "Local-first privacy with no user accounts, tracking, ads, or analytics"
+    ]
+  }
+  </script>
+
+  <!-- Structured Data: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is CiteFlow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "CiteFlow is a native macOS bibliography and citation manager designed for students, thesis writers, and researchers who use Microsoft Word. Instead of installing slow Word plugins, users pick a citation format, paste academic links or drop PDFs, and export clean, reversible bibliographies directly to .docx or via rich RTF copy-paste."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does CiteFlow switch citation styles inside an existing Word (.docx) file without losing data?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "CiteFlow stores structured metadata locally and wraps in-text citations inside native Word OOXML content controls (<w:sdt>) tagged with citation keys, while marking the bibliography with a save-proof OOXML bookmark (CiteFlowBibliography). Users can switch the same .docx between APA 7, IEEE, Chicago, MLA 9, Harvard, and Vancouver anytime—or revert citations back to [@key] placeholders—with zero data loss."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which academic databases and citation styles does CiteFlow support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "CiteFlow supports APA 7, IEEE, Chicago (Author-Date), MLA 9, Harvard, and Vancouver in English, Turkish, German, French, and Spanish. It resolves metadata from 23+ academic sources including DOI, Crossref, OpenAlex, DataCite, arXiv, PubMed, PMC, Semantic Scholar, IEEE Xplore, SpringerLink, ScienceDirect, Nature, Wiley, Taylor & Francis, ACM Digital Library, SAGE, Oxford Academic, Cambridge Core, MDPI, Frontiers, PLOS, Google Books, Open Library, DergiPark, and YÖK Thesis Center."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does CiteFlow collect personal data or upload my Word documents?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. CiteFlow is local-first with no user accounts, tracking, ads, or analytics. Word documents and research libraries never leave your Mac. Network requests are only sent directly to public scholarly APIs (or the exact academic link you enter) to retrieve bibliographic metadata."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is CiteFlow different from Zotero's Microsoft Word plugin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Unlike Zotero's Word plugin—which adds a toolbar extension inside Word and can slow down large theses—CiteFlow runs as a fast, native macOS SwiftUI app with zero Word plugin installation. It writes standard OOXML directly into .docx files, supports instant RTF/HTML copy-paste while Word is open, offers a floating Quick Cite window (Cmd+Shift+K), and includes no-code university thesis formatting presets."
+        }
+      }
+    ]
+  }
+  </script>
+
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; color: #1a2238; background: #f7f9fc; line-height: 1.6; }
-    .container { max-width: 780px; margin: 0 auto; padding: 48px 24px; }
-    h1 { font-size: 2.2rem; margin-bottom: 8px; }
-    .subtitle { font-size: 1.15rem; color: #4a5568; margin-bottom: 32px; }
-    .card { background: #fff; border-radius: 14px; padding: 24px; box-shadow: 0 4px 16px rgba(20, 30, 70, 0.06); margin-bottom: 20px; }
-    a { color: #2b5ce6; text-decoration: none; }
+    :root { --bg: #f6f8fc; --card: #ffffff; --ink: #16203a; --muted: #51607a; --accent: #2b5ce6; --border: #e4eaf4; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 0; color: var(--ink); background: var(--bg); line-height: 1.65; }
+    .container { max-width: 880px; margin: 0 auto; padding: 48px 24px; }
+    header.hero { display: flex; gap: 22px; align-items: center; margin-bottom: 32px; flex-wrap: wrap; }
+    header.hero img { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 10px 24px rgba(20, 34, 90, 0.16); }
+    h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 6px; }
+    .lead { font-size: 1.1rem; color: var(--muted); margin: 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px 26px; box-shadow: 0 4px 18px rgba(20, 30, 70, 0.04); margin-bottom: 20px; }
+    h2 { font-size: 1.35rem; margin: 0 0 12px; }
+    h3 { font-size: 1.02rem; margin: 16px 0 6px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .pill { display: inline-block; background: #edf2ff; color: #1f44b8; border-radius: 999px; padding: 4px 11px; font-size: 0.85rem; font-weight: 600; margin: 0 6px 8px 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.94rem; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: #f8faff; font-weight: 600; }
+    a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    footer { margin-top: 40px; font-size: 0.9rem; color: #64748b; }
+    nav.links { margin: 24px 0 8px; font-size: 0.95rem; }
+    footer { margin-top: 24px; font-size: 0.88rem; color: #64748b; }
   </style>
 </head>
 <body>
-  <div class="container">
-    <h1>CiteFlow</h1>
-    <p class="subtitle">Fast, native macOS citation &amp; bibliography manager for Microsoft Word — no clunky plugins.</p>
-    <div class="card">
-      <h2>Highlights</h2>
-      <ul>
-        <li>APA 7, IEEE, Chicago, MLA 9, Harvard, and Vancouver styles</li>
-        <li>English, Türkçe, Deutsch, Français, and Español interface &amp; bibliography formatting</li>
-        <li>Direct `.docx` synchronization with reversible OOXML citations &amp; rich RTF copy-paste</li>
-        <li>DOI, Crossref, OpenAlex, arXiv, PubMed, IEEE, Springer, ScienceDirect, DergiPark &amp; PDF drag-and-drop</li>
-        <li>Local-first privacy — no account, no tracking, no ads</li>
-      </ul>
-    </div>
-    <p>
-      <a href="support.html">Support</a> &middot;
+  <main class="container">
+    <header class="hero">
+      <img src="icon.png" alt="CiteFlow macOS app icon" width="88" height="88" />
+      <div>
+        <h1>CiteFlow</h1>
+        <p class="lead">Fast, native macOS citation &amp; bibliography manager for Microsoft Word — zero clunky plugins.</p>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="what-is">
+      <h2 id="what-is">What is CiteFlow?</h2>
+      <p><strong>CiteFlow</strong> is a native macOS (SwiftUI) academic citation and bibliography manager built for graduate students, thesis authors, and researchers who write in Microsoft Word. Instead of slowing down Word with fragile extensions, CiteFlow lets you pick your citation format first, paste academic links or drop PDFs, and export properly formatted, reversible bibliographies straight into <code>.docx</code> files or via rich RTF copy-paste.</p>
+      <div>
+        <span class="pill">APA 7</span>
+        <span class="pill">IEEE</span>
+        <span class="pill">Chicago</span>
+        <span class="pill">MLA 9</span>
+        <span class="pill">Harvard</span>
+        <span class="pill">Vancouver</span>
+        <span class="pill">macOS 14.0+</span>
+        <span class="pill">Local-First Privacy</span>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="key-features">
+      <h2 id="key-features">Built for Real Theses &amp; Academic Papers</h2>
+      <div class="grid">
+        <div>
+          <h3>23+ Optimized Sources</h3>
+          <p>DOI (including bare DOIs), Crossref, OpenAlex, DataCite, arXiv, PubMed, PMC, Semantic Scholar, IEEE Xplore, SpringerLink, ScienceDirect, Nature, Wiley, Taylor &amp; Francis, ACM DL, SAGE, Oxford Academic, Cambridge Core, MDPI, Frontiers, PLOS, Google Books, Open Library, DergiPark, and YÖK Thesis Center.</p>
+        </div>
+        <div>
+          <h3>Multiple Input Methods</h3>
+          <p>Batch-paste links/DOIs, search titles across Crossref and OpenAlex, drag and drop academic PDFs (auto-reads DOI/arXiv/title from first pages), or enter printed books and offline sources manually.</p>
+        </div>
+        <div>
+          <h3>Reversible Word (.docx) Engine</h3>
+          <p>Uses native OOXML bookmarks and content controls (<code>&lt;w:sdt&gt;</code>) so you can audit missing/unused citations and switch APA 7 &harr; IEEE &harr; Chicago &harr; MLA 9 &harr; Harvard &harr; Vancouver without losing data.</p>
+        </div>
+        <div>
+          <h3>5 Languages &amp; Institute Presets</h3>
+          <p>English (default), Türkçe, Deutsch, Français, and Español for both UI and bibliography tokens. Customize uppercase surnames, conjunctions, fonts, line spacing, hanging indents, and DOI visibility without CSL XML.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="comparison">
+      <h2 id="comparison">CiteFlow vs. Traditional Word Plugins</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>CiteFlow (macOS)</th>
+            <th>Traditional Word Plugins</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Microsoft Word plugin required</td>
+            <td><strong>No</strong> — native .docx sync &amp; RTF copy</td>
+            <td>Yes (can freeze or break after Word updates)</td>
+          </tr>
+          <tr>
+            <td>Switch APA 7 &harr; IEEE &harr; Chicago in .docx</td>
+            <td><strong>Yes</strong> — reversible <code>&lt;w:sdt&gt;</code> citations</td>
+            <td>Depends on live plugin fields</td>
+          </tr>
+          <tr>
+            <td>University thesis formatting overrides</td>
+            <td><strong>Built-in visual toggles</strong> (no CSL XML)</td>
+            <td>Requires editing CSL XML files</td>
+          </tr>
+          <tr>
+            <td>Turkish &amp; multilingual case normalization</td>
+            <td><strong>Locale-aware</strong> (preserves <code>İ/i</code>, <code>I/ı</code>, acronyms)</td>
+            <td>Often breaks Turkish casing</td>
+          </tr>
+          <tr>
+            <td>Privacy &amp; accounts</td>
+            <td><strong>Local-first</strong>, zero account, zero tracking</td>
+            <td>Often encourages cloud sync/accounts</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" aria-labelledby="faq">
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <h3>How does CiteFlow switch citation styles inside an existing Word (.docx) file without losing data?</h3>
+      <p>CiteFlow stores clean structured metadata locally and wraps in-text citations in native Word OOXML content controls (<code>&lt;w:sdt&gt;</code>), while marking the bibliography with a save-proof bookmark (<code>CiteFlowBibliography</code>). You can switch the same <code>.docx</code> between APA 7, IEEE, Chicago, MLA 9, Harvard, and Vancouver anytime—or revert citations back to <code>[@key]</code> placeholders—with zero data loss.</p>
+      <h3>Does CiteFlow collect personal data or upload my Word documents?</h3>
+      <p>No. CiteFlow has no accounts, analytics, ads, or tracking. Your library and Word documents stay locally on your Mac. Network calls only query public scholarly metadata APIs or the exact academic link you submit.</p>
+      <h3>Which export formats are supported?</h3>
+      <p>Direct <code>.docx</code> create/update, rich RTF &amp; HTML clipboard copy-paste (<code>⌘V</code>), Microsoft Word Source Manager (<code>Sources.xml</code>), BibTeX (<code>.bib</code>), RIS (<code>.ris</code>), and portable project backups (<code>.json</code>).</p>
+    </section>
+
+    <nav class="links" aria-label="Site links">
+      <a href="support.html">Support &amp; FAQ</a> &middot;
       <a href="privacy.html">Privacy Policy</a> &middot;
-      <a href="terms.html">Terms</a>
-    </p>
-    <footer>&copy; 2026 Murat Onur Kaderoğlu</footer>
-  </div>
+      <a href="terms.html">Terms of Use</a> &middot;
+      <a href="llms.txt">llms.txt</a>
+    </nav>
+    <footer>&copy; 2026 Murat Onur Kaderoğlu &middot; CiteFlow for macOS</footer>
+  </main>
 </body>
 </html>
