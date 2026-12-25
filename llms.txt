@@ -1,0 +1,36 @@
+# CiteFlow
+
+> CiteFlow is a fast, native macOS (SwiftUI) academic citation and bibliography manager for Microsoft Word. It formats APA 7, IEEE, Chicago (Author-Date), MLA 9, Harvard, and Vancouver bibliographies across English, Turkish, German, French, and Spanish without requiring clunky Word plugins.
+
+## Key Facts
+- **Platform:** macOS 14.0+ (Universal Binary: Apple Silicon arm64 + Intel x86_64)
+- **Developer:** Murat Onur Kaderoğlu
+- **Bundle ID:** `com.muratonurkaderoglu.CiteFlow`
+- **Version:** 1.0
+- **Default Language:** English (also localized in Türkçe, Deutsch, Français, Español)
+- **Privacy:** Local-first. Data Not Collected. No accounts, no analytics, no tracking, no ads.
+
+## Supported Citation Styles
+- APA 7th Edition
+- IEEE
+- Chicago (Author-Date)
+- MLA 9th Edition
+- Harvard
+- Vancouver
+- Plus no-code visual customization (uppercase surnames, conjunction override, italic/bold/plain emphasis, DOI toggle, `2024a`/`2024b` disambiguation, font family/size, line spacing, hanging indent, cited-only bibliography sync).
+
+## Supported Academic Platforms (23+)
+DOI (including bare DOIs), Crossref, OpenAlex, DataCite, arXiv, PubMed, PubMed Central (PMC), Semantic Scholar, IEEE Xplore, SpringerLink, ScienceDirect, Nature, Wiley Online Library, Taylor & Francis, ACM Digital Library, SAGE Journals, Oxford Academic, Cambridge Core, MDPI, Frontiers, PLOS, Google Books, Open Library, DergiPark, and YÖK Ulusal Tez Merkezi.
+
+## Word Integration & Export Formats
+- Direct `.docx` creation and idempotent updates via save-proof OOXML bookmarks (`CiteFlowBibliography`)
+- Reversible in-text citations via native OOXML content controls (`<w:sdt>`), allowing users to switch APA 7 ↔ IEEE ↔ Chicago ↔ MLA 9 ↔ Harvard ↔ Vancouver inside the same Word file or revert back to `[@key]`
+- Rich RTF & HTML clipboard copy-paste (`⌘V`) preserving italics and hanging indents
+- Word Source Manager (`Sources.xml`), BibTeX (`.bib`), RIS (`.ris`), and portable `.json` project backups
+- Floating Quick Cite window (`⌘⇧K`) above Microsoft Word
+
+## Official Pages
+- [Home](https://murat-onur-kaderoglu.github.io/citeflow-support/)
+- [Support & FAQ](https://murat-onur-kaderoglu.github.io/citeflow-support/support.html)
+- [Privacy Policy](https://murat-onur-kaderoglu.github.io/citeflow-support/privacy.html)
+- [Terms of Use](https://murat-onur-kaderoglu.github.io/citeflow-support/terms.html)
